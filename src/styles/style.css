@@ -1,6 +1,150 @@
-.app-title {
-  margin: 24px 0;
-  text-align: center;
+/* Zmienne – łatwo zmienić kolorystykę w jednym miejscu */
+:root {
+  --gc-accent: #4f46e5;
+  --gc-accent-dark: #3730a3;
+  --gc-text: #1f2937;
+  --gc-text-muted: #6b7280;
+  --gc-surface: #ffffff;
+  --gc-bg: #f4f5f7;
+  --gc-border: #e5e7eb;
+  --gc-radius: 0.75rem;
+  --gc-shadow: 0 2px 8px rgba(15, 23, 42, 0.08);
+  --gc-shadow-hover: 0 12px 24px rgba(15, 23, 42, 0.16);
 }
 
-/* TODO: dodać style pozostałych klas (lista w README.md) */
+body {
+  background-color: var(--gc-bg);
+  color: var(--gc-text);
+}
+
+/* ---------- Nagłówek ---------- */
+.app-header {
+  text-align: center;
+  padding: 2rem 1rem;
+  margin-bottom: 1.5rem;
+  color: #fff;
+  background: linear-gradient(135deg, var(--gc-accent), #7c3aed);
+  border-radius: var(--gc-radius);
+  box-shadow: var(--gc-shadow);
+}
+
+.app-title {
+  margin: 0;
+  font-weight: 800;
+  font-size: clamp(1.75rem, 4vw, 2.75rem);
+  letter-spacing: 0.02em;
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+}
+
+/* własna klasa dodana w App.jsx */
+.app-subtitle {
+  margin-top: 0.5rem;
+  margin-bottom: 0;
+  font-size: 0.95rem;
+  opacity: 0.9;
+}
+
+/* ---------- Wyszukiwarka ---------- */
+.search-bar {
+  max-width: 520px;
+  margin: 0 auto 2rem;
+}
+
+.search-input {
+  padding: 0.75rem 1.25rem;
+  border: 2px solid var(--gc-border);
+  border-radius: 999px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.search-input:focus {
+  border-color: var(--gc-accent);
+  box-shadow: 0 0 0 0.25rem rgba(79, 70, 229, 0.2);
+}
+
+/* ---------- Lista gier ---------- */
+.game-catalog {
+  padding-bottom: 2rem;
+}
+
+.game-list {
+  row-gap: 1.5rem;
+}
+
+/* ---------- Karta gry ---------- */
+.game-card {
+  height: 100%;
+  overflow: hidden;
+  background-color: var(--gc-surface);
+  border: 1px solid var(--gc-border);
+  border-radius: var(--gc-radius);
+  box-shadow: var(--gc-shadow);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.game-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--gc-shadow-hover);
+}
+
+.game-card-image {
+  width: 100%;
+  height: 12rem;
+  object-fit: cover;
+  background-color: #e5e7eb;
+}
+
+.game-card-title {
+  margin-bottom: 0.5rem;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--gc-text);
+}
+
+.game-card-genre {
+  display: inline-block;
+  margin-bottom: 0.75rem;
+  padding: 0.15rem 0.6rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--gc-accent-dark);
+  background-color: rgba(79, 70, 229, 0.1);
+  border-radius: 999px;
+}
+
+.game-card-price {
+  margin-bottom: 0.5rem;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--gc-accent);
+}
+
+.game-card-description {
+  display: -webkit-box;
+  overflow: hidden;
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: var(--gc-text-muted);
+  -webkit-line-clamp: 3; /* opis maksymalnie 3 linie */
+  -webkit-box-orient: vertical;
+}
+
+/* ---------- Telefony ---------- */
+@media (max-width: 575.98px) {
+  .app-header {
+    padding: 1.5rem 1rem;
+    margin-bottom: 1rem;
+    border-radius: 0;
+  }
+
+  .search-bar {
+    margin-bottom: 1.25rem;
+  }
+
+  .game-card-image {
+    height: 10rem;
+  }
+}
