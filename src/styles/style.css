@@ -2,6 +2,9 @@
   margin: 24px 0;
   text-align: center;
   background-color: #FFE74C;
+  animation-name: koloro;
+  animation-duration: 2s;
+  animation-iteration-count: infinite;
 }
 
 /* TODO: dodać style pozostałych klas (lista w README.md)
@@ -15,6 +18,7 @@
 */
 body{
   background-color: #FF5964;
+  font-family: Geneva;
 }
 .app-header{
   
@@ -50,5 +54,27 @@ background-color: #FFFFFF;
 
 } 
 .game-card-description{
-
+  font-family: Times New Roman;
+}
+footer{
+  background-image:url("fire.gif");
+  width: 100%;
+  height: 500px;
+  bottom:auto;
+}
+@keyframes koloro{
+  0%{background-color:#FF5964 ;}
+  20%{background-color:#6BF178 ;}
+  40%{background-color: #FFFFFF;}
+  60%{background-color: #35A7FF;}
+  80%{background-color: #FFE74C;}
+  100%{background-color:#FF5964 ;}
+}
+#przycisko:hover{
+  animation-name: obrot;
+  animation-iteration-count: infinite;
+  animation-duration: 50ms;
+}
+@keyframes obrot{
+  50%{transform: rotate(360deg);}
 }
