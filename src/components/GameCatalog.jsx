@@ -4,7 +4,7 @@ import {useState} from 'react';
 
 
 function GameCatalog({ games }) {
-  const[filteredContent, setFilteredContent] = useState([])
+  const[filteredContent, setFilteredContent] = useState(games)
   // TODO: doda? stan wyszukiwarki (useState)
   // TODO: przekaza? searchText i onSearchChange do SearchBar
   // TODO: wyfiltrowa? gry po tytule (filter)
@@ -26,13 +26,13 @@ function GameCatalog({ games }) {
     <div className="game-catalog">
       <SearchBar onSearchChange={onSearchChanged} />
       <div className="row game-list">
-        <div className="col-12 col-md-6 col-lg-4">
           {
             filteredContent.map( game =>
-            <GameCard game={game} />
-          )
+              <div className="col-12 col-md-6 col-lg-4">
+                <GameCard game={game} />
+              </div>
+            )
           }
-        </div>
       </div>
     </div>
   );
