@@ -8,15 +8,11 @@ function GameCard({ game }) {
     <div className="card game-card">
       <div className="card-body">
         <h5 className="card-title game-card-title">{game.title}</h5>
-<<<<<<< Updated upstream
-        <button className="btn btn-primary">Szczegóły</button>
-=======
         <button className="btn btn-primary" id="przycisko" onClick={()=>setDescActive(!descActive)}>Szczegóły</button>
         {descActive?
         <>
->>>>>>> Stashed changes
         <p className="game-card-genre">{game.genre}</p>
-        <p className="game-card-price">Cena: {game.price}</p>
+        <p className="game-card-price">Cena: {game.price} zł</p>
         <img src={game.image} className="game-card-image"></img>
         </>
         :

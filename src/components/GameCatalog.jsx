@@ -17,8 +17,9 @@ function GameCatalog({ games }) {
       )
     }
   }
-  return (
-    <div className="game-catalog">
+return (
+<>
+  <div className="game-catalog">
       <SearchBar onSearchChange={onSearchChanged} />
       <div className="row game-list">
           {
@@ -30,6 +31,10 @@ function GameCatalog({ games }) {
           }
       </div>
     </div>
-)
-  }
-export default GameCatalog
+  <footer>
+    
+  </footer>
+  </>
+);
+}
+export default GameCatalog;
