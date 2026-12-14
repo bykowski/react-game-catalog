@@ -39,6 +39,6 @@ function GameCatalog({ games }) {
           }
       </div>
     </div>
-);
+  )
 }
 export default GameCatalog;
