@@ -4,7 +4,7 @@ import {useState} from 'react';
 
 
 function GameCatalog({ games }) {
-  const[filteredContent, setFilteredContent] = useState([])
+  const[filteredContent, setFilteredContent] = useState(games)
   // TODO: doda? stan wyszukiwarki (useState)
   // TODO: przekaza? searchText i onSearchChange do SearchBar
   // TODO: wyfiltrowa? gry po tytule (filter)
