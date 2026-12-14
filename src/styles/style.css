@@ -1,17 +1,26 @@
 .app-title {
   margin: 24px 0;
   text-align: center;
+  background-color: #FFE74C;
 }
 
-/* TODO: dodać style pozostałych klas (lista w README.md) */
+/* TODO: dodać style pozostałych klas (lista w README.md)
+ Colors:
+#FFE74C
+#FF5964
+#FFFFFF
+#6BF178
+#35A7FF
+
+*/
+body{
+  background-color: #FF5964;
+}
 .app-header{
-
-}
-.app-title{
-
+  
 }
 .search-bar{
-
+background-color: #FFFFFF;
 }
 .search-input{
 
@@ -20,10 +29,10 @@
 
 }
 .game-list{
-
+  display: flex;
 }
 .game-card{
-
+  background-color: #6BF178;
 }
 .game-card-image{
 
@@ -36,7 +45,7 @@
 }
 .game-card-price{
 
-}
+} 
 .game-card-description{
-  
+
 }
