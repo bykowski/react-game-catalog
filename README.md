@@ -112,3 +112,5 @@ Jeśli trzeba zmienić `className` w pliku innego ucznia, ustalcie to najpierw w
     ```
 
 Na koniec zajęć każdy zespół prezentuje swoją aplikację i porównuje ją z efektami innych zespołów.
+
+https://chatgpt.com/share/6b18fccf-95d8-83ed-accf-e3ecd4dd6c19?ogimg=plain
