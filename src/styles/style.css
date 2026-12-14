@@ -33,9 +33,12 @@ background-color: #FFFFFF;
 }
 .game-card{
   background-color: #6BF178;
+  height: 400px;
+  text-align: center;
 }
 .game-card-image{
-
+  height: 200px;
+  width: 300px;
 }
 .game-card-title{
 
