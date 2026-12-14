@@ -16,7 +16,7 @@ function GameCatalog({ games }) {
     }else{
       setFilteredContent(
         games.filter(game=>
-          game.title.toLowerCase().includes(sieve)
+          game.title.toLowerCase().includes(sieve.toLowerCase())
         )
       )
     }
