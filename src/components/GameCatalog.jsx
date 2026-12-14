@@ -10,7 +10,7 @@ function GameCatalog({ games }) {
   // TODO: wyświetlić wszystkie gry zamiast jednej (map)
 
   const[filteredContent, setFilteredContent] = useState(games)
-  
+
   function onSearchChanged(sieve){
     if (sieve==""){
       setFilteredContent(games)
@@ -39,7 +39,6 @@ function GameCatalog({ games }) {
           }
       </div>
     </div>
-  </div>
 );
 }
 export default GameCatalog;
