@@ -4,12 +4,13 @@ import {useState} from 'react';
 
 
 function GameCatalog({ games }) {
-  const[filteredContent, setFilteredContent] = useState(games)
-  // TODO: doda? stan wyszukiwarki (useState)
-  // TODO: przekaza? searchText i onSearchChange do SearchBar
-  // TODO: wyfiltrowa? gry po tytule (filter)
-  // TODO: wy?wietli? wszystkie gry zamiast jednej (map)
+  // TODO: dodać stan wyszukiwarki (useState)
+  // TODO: przekazać searchText i onSearchChange do SearchBar
+  // TODO: wyfiltrować gry po tytule (filter)
+  // TODO: wyświetlić wszystkie gry zamiast jednej (map)
 
+  const[filteredContent, setFilteredContent] = useState(games)
+  
   function onSearchChanged(sieve){
     if (sieve==""){
       setFilteredContent(games)
@@ -26,6 +27,9 @@ function GameCatalog({ games }) {
     <div className="game-catalog">
       <SearchBar onSearchChange={onSearchChanged} />
       <div className="row game-list">
+        <div className="col-12 col-md-6 col-lg-4">
+          <GameCard game={games[0]} />
+        </div>
           {
             filteredContent.map( game =>
               <div className="col-12 col-md-6 col-lg-4">
@@ -35,7 +39,7 @@ function GameCatalog({ games }) {
           }
       </div>
     </div>
-  );
+  </div>
+);
 }
-
 export default GameCatalog;
