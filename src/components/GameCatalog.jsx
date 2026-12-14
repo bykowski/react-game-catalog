@@ -1,13 +1,11 @@
-import SearchBar from "./SearchBar.jsx";
-import GameCard from "./GameCard.jsx";
-import {useState} from "react";
-function GameCatalog({ games }) {
-  const[filteredContent, setFilteredContent] = useState([])
-  // TODO: doda? stan wyszukiwarki (useState)
-  // TODO: przekaza? searchText i onSearchChange do SearchBar
-  // TODO: wyfiltrowa? gry po tytule (filter)
-  // TODO: wy?wietli? wszystkie gry zamiast jednej (map)
+import {useState} from 'react'
+import GameCard from "./GameCard.jsx"
+import SearchBar from "./SearchBar.jsx"
 
+function GameCatalog({ games }) {
+
+  const[filteredContent, setFilteredContent] = useState(games)
+  
   function onSearchChanged(sieve){
     if (sieve==""){
       setFilteredContent(games)
@@ -22,15 +20,17 @@ function GameCatalog({ games }) {
 return (
 <>
   <div className="game-catalog">
-    <SearchBar onSearchChange={onSearchChanged} />
-    <div className="row game-list g-4">
-      {filteredContent.map((game) => (
-        <div key={game.id} className="col-12 col-md-6 col-lg-4">
-          <GameCard game={game} />
-        </div>
-      ))}
+      <SearchBar onSearchChange={onSearchChanged} />
+      <div className="row game-list">
+          {
+            filteredContent.map( game =>
+              <div key={game.id} className="col-12 col-md-6 col-lg-4">
+                <GameCard game={game} />
+              </div>
+            )
+          }
+      </div>
     </div>
-  </div>
   <footer>
     
   </footer>
