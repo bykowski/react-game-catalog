@@ -123,24 +123,24 @@ export const games = [
 
    { 
     id:11,
-    title: "",
-    genre:"" ,
-    price:"",
-    year: 1234,
-    description:"",
-    image:"",
-    rating: 99
+    title: "EA FC 27",
+    genre:"symulator piłki nożnej" ,
+    price:309.99,
+    year: 2026,
+    description:"Symulator piłki nożnej, w którym wcielasz się w menedżera, zawodnika lub tworzysz własny zespół marzeń, walczącego o najwyższe trofea i sportową chwałę na najbardziej prestiżowych, licencjonowanych stadionach świata",
+    image:"ea.jpg",
+    rating: 74
 
   },
    { 
     id:12,
-    title: "",
-    genre:"" ,
-    price:"",
-    year: 1234,
-    description:"",
-    image:"",
-    rating: 99
+    title: "Counter-Strike 2",
+    genre:"wieloosobowa strzelanka pierwszoosobowa FPS oraz strzelanka taktyczna" ,
+    price:"free-to-play",
+    year: 2023,
+    description:"Taktyczna strzelanka pierwszoosobowa, w której wcielasz się w operatora elitarnych jednostek antyterrorystycznych lub terrorystów, walczącego o zwycięstwo w dynamicznych, drużynowych starciach opartych na precyzji, strategii i ekonomii na kultowych mapach całego świata",
+    image:"cs.webp",
+    rating: 82
 
   },
    { 
