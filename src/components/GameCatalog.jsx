@@ -19,14 +19,21 @@ function GameCatalog({ games }) {
       />
 
       <div className="row game-list">
-        {filteredGames.map((game) => (
-          <div
-            className="col-12 col-md-6 col-lg-4"
-            key={game.id}
-          >
-            <GameCard game={game} />
+        {filteredGames.length > 0 ? (
+          filteredGames.map((game) => (
+            <div
+              className="col-12 col-md-6 col-lg-4"
+              key={game.id}
+            >
+              <GameCard game={game} />
+            </div>
+          ))
+        ) : (
+          <div className="col-12 text-center no-games">
+            <h3>Nie znaleziono gier 😕</h3>
+            <p>Spróbuj wpisać inną nazwę.</p>
           </div>
-        ))}
+        )}
       </div>
     </div>
   );
