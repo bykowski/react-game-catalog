@@ -1,11 +1,40 @@
-function GameCard({ game }) {
-  // TODO: wyświetlić obraz, gatunek, rok, cenę i opis gry
 
+function GameCard({ game }) {
   return (
-    <div className="card game-card">
+    <div className="game-card card h-100">
+
+      <img
+        src={game.image}
+        alt={game.title}
+        className="game-card-image card-img-top"
+      />
+
       <div className="card-body">
-        <h5 className="card-title game-card-title">{game.title}</h5>
-        <button className="btn btn-primary">Szczegóły</button>
+
+        <h3 className="game-card-title">
+          {game.title}
+        </h3>
+
+        <p className="game-card-genre">
+          Gatunek: {game.genre}
+        </p>
+
+        <p className="game-card-description">
+          {game.description}
+        </p>
+
+        <div className="game-card-footer d-flex justify-content-between align-items-center">
+
+          <span className="game-card-year">
+            {game.year}
+          </span>
+
+          <strong className="game-card-price">
+            {Number(game.price).toFixed(2)} zł
+          </strong>
+
+        </div>
+
       </div>
     </div>
   );
